@@ -1,0 +1,26 @@
+
+Incident ID: INC-0915
+
+Service: Payment API
+
+Severity: Critical
+
+Root Cause:
+Database connection pool exhaustion.
+
+Description:
+The Payment API experienced database connection
+timeouts because all available database connections
+were occupied by active transactions.
+
+Observed Symptoms:
+1. HTTP 500 errors.
+2. High database connection pool utilization.
+3. Increased API response latency.
+4. Failed payment transactions.
+
+Resolution:
+The engineering team investigated active database
+connections and optimized connection handling.
+
+Status: Resolved

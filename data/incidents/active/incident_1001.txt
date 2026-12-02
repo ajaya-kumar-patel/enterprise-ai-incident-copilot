@@ -1,0 +1,27 @@
+Incident ID: INC-1001
+
+Service: Payment API
+
+Severity: Critical
+
+Status: Active
+
+Reported Time: 2026-12-02 10:00:00
+
+Description:
+Users are experiencing payment failures
+when attempting to complete transactions.
+
+Observed Symptoms:
+1. HTTP 500 errors from the Payment API.
+2. Increased API response latency.
+3. Database connection timeout errors.
+4. Increased CPU utilization.
+
+Business Impact:
+Customers cannot reliably complete
+online payments.
+
+Investigation Required:
+Identify the probable root cause
+and recommend corrective actions.

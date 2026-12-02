@@ -1,0 +1,16 @@
+Incident ID: INC-0628
+Service: Payment API
+Severity: High
+Root Cause:
+Database deadlock.
+Description:
+Concurrent payment transactions caused database
+deadlocks, preventing some transactions from completing.
+Observed Symptoms:
+1. Database deadlock errors.
+2. Failed payment transactions.
+3. Increased transaction latency.
+Resolution:
+The engineering team reviewed transaction ordering
+and optimized database locking.
+Status: Resolved

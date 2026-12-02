@@ -1,0 +1,15 @@
+Incident ID: INC-0593
+Service: Authentication API
+Severity: Critical
+Root Cause:
+Authentication token validation failure.
+Description:
+Users could not access the application because
+the authentication service rejected valid tokens.
+Observed Symptoms:
+1. HTTP 401 errors.
+2. Failed login requests.
+3. Authentication failures.
+Resolution:
+The authentication configuration was corrected.
+Status: Resolved

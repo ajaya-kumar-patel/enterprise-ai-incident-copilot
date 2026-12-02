@@ -1,0 +1,43 @@
+
+[
+  {
+    "query": "Payment API database connection timeout",
+    "relevant_incidents": ["incident_0915.txt", "incident_0832.txt"]
+  },
+  {
+    "query": "Database connection pool exhaustion",
+    "relevant_incidents": ["incident_0915.txt"]
+  },
+  {
+    "query": "Network connectivity failure affecting payment requests",
+    "relevant_incidents": ["incident_0832.txt"]
+  },
+  {
+    "query": "Slow SQL queries and increased response latency",
+    "relevant_incidents": ["incident_0754.txt"]
+  },
+  {
+    "query": "Payment transactions failing because database connections are occupied",
+    "relevant_incidents": ["incident_0915.txt"]
+  },
+  {
+    "query": "Payment gateway unavailable and HTTP 503 errors",
+    "relevant_incidents": ["incident_0641.txt"]
+  },
+  {
+    "query": "Database deadlock during concurrent transactions",
+    "relevant_incidents": ["incident_0628.txt"]
+  },
+  {
+    "query": "Authentication token validation and login failures",
+    "relevant_incidents": ["incident_0593.txt"]
+  },
+  {
+    "query": "Redis cache connection errors causing API latency",
+    "relevant_incidents": ["incident_0472.txt"]
+  },
+  {
+    "query": "Payment API high memory utilization and application restarts",
+    "relevant_incidents": ["incident_0391.txt"]
+  }
+]

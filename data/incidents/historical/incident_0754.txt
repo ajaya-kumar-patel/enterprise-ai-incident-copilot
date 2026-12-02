@@ -1,0 +1,25 @@
+
+Incident ID: INC-0754
+
+Service: Order Management API
+
+Severity: Medium
+
+Root Cause:
+Slow database queries.
+
+Description:
+The application experienced increased response
+latency because database queries were taking
+longer than expected.
+
+Observed Symptoms:
+1. Increased API response time.
+2. Slow SQL query execution.
+3. Delayed transaction processing.
+
+Resolution:
+The engineering team optimized SQL queries
+and reviewed database indexes.
+
+Status: Resolved

@@ -1,0 +1,15 @@
+Incident ID: INC-0472
+Service: Order Management API
+Severity: High
+Root Cause:
+Redis cache unavailable.
+Description:
+The application experienced increased response
+latency because Redis cache connections were failing.
+Observed Symptoms:
+1. Cache connection errors.
+2. Increased API response latency.
+3. High database query volume.
+Resolution:
+Redis service availability was restored.
+Status: Resolved

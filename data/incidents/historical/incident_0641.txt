@@ -1,0 +1,15 @@
+Incident ID: INC-0641
+Service: Payment API
+Severity: High
+Root Cause:
+External payment gateway unavailable.
+Description:
+The Payment API could not complete transactions
+because the external payment gateway was unavailable.
+Observed Symptoms:
+1. Payment requests failed.
+2. Gateway returned HTTP 503.
+3. Transaction processing delays.
+Resolution:
+The gateway provider restored the service.
+Status: Resolved

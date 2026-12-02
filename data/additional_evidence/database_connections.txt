@@ -1,0 +1,14 @@
+DATABASE CONNECTION DIAGNOSTICS
+
+Service: Payment API
+
+Maximum Database Connections: 100
+Active Database Connections: 98
+Idle Database Connections: 2
+Waiting Requests: 24
+Average Connection Acquisition Time: 4.8 seconds
+Longest Active Connection: 185 seconds
+
+Observation:
+The database connection pool is operating close to its maximum capacity.
+Multiple requests are waiting for available database connections.

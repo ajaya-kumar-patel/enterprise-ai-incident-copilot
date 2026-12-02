@@ -1,0 +1,25 @@
+
+Incident ID: INC-0832
+
+Service: Payment API
+
+Severity: High
+
+Root Cause:
+Database connectivity failure.
+
+Description:
+The Payment API could not establish connections
+with the database server because of a network
+connectivity issue.
+
+Observed Symptoms:
+1. Database connection timeout.
+2. HTTP 500 errors.
+3. Failed payment requests.
+
+Resolution:
+The network team restored database connectivity
+and verified application communication.
+
+Status: Resolved

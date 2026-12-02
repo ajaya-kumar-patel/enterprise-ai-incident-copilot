@@ -1,0 +1,16 @@
+Incident ID: INC-0391
+Service: Payment API
+Severity: Critical
+Root Cause:
+Payment service memory exhaustion.
+Description:
+The Payment API became unstable because memory
+utilization increased continuously.
+Observed Symptoms:
+1. High memory utilization.
+2. Application restarts.
+3. HTTP 500 errors.
+Resolution:
+The engineering team identified a memory leak
+and deployed a fix.
+Status: Resolved

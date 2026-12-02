@@ -1,0 +1,53 @@
+
+Runbook ID: RB-001
+
+Title: Payment API Database Connection Failure
+
+Service: Payment API
+
+Severity: High
+
+Description:
+This runbook describes the investigation procedure
+for database connection failures affecting the
+Payment API.
+
+Possible Symptoms:
+1. Database connection timeout errors.
+2. HTTP 500 errors from the Payment API.
+3. Increased API response latency.
+4. High database connection pool utilization.
+
+Investigation Steps:
+
+Step 1: Check Database Connectivity
+Verify whether the application can connect
+to the database server.
+
+Step 2: Inspect Active Connections
+Check the number of active database connections.
+
+Step 3: Check Connection Pool Utilization
+Verify whether connection pool utilization
+has exceeded 80 percent.
+
+Step 4: Inspect Application Logs
+Search for database timeout and connection
+acquisition errors.
+
+Step 5: Review Recent Changes
+Check whether recent deployments or configuration
+changes affected database connectivity.
+
+Recommended Actions:
+
+1. Investigate connection pool exhaustion.
+2. Verify database connection configuration.
+3. Identify long-running database queries.
+4. Review connection timeout settings.
+5. Escalate to the database engineering team
+   if the issue persists.
+
+Safety:
+Do not restart production services or modify
+database configurations without authorization.

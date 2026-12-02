@@ -1,0 +1,6 @@
+
+CPU Utilization: 95
+Memory Utilization: 85
+API Response Time: 5200
+Error Rate: 35
+Database Connection Pool: 98
